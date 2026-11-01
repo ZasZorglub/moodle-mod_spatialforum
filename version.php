@@ -18,7 +18,7 @@
  * Spatial forum discussion activity.
  *
  * @package    mod_spatialforum
- * @copyright  2026 Anders Christian Sloth
+ * @copyright  2026 Simple Solutions
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
