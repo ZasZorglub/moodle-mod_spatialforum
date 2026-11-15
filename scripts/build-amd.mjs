@@ -45,7 +45,10 @@ for (const name of ['spatialforum', 'excerpts', 'drafts']) {
     }).code;
     const result = await minify(transformed, {
         sourceMap: {filename: `${name}.min.js`, url: `${name}.min.js.map`},
-        format: {comments: /@copyright|@license/},
+        format: {
+            comments: false,
+            preamble: source.match(/\/\*\*[\s\S]*?\*\//)[0],
+        },
     });
     const code = result.code + '\n';
     new Script(code, {filename: name});
