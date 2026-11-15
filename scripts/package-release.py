@@ -24,10 +24,14 @@ files = subprocess.check_output(
 ).decode().split('\0')
 files = sorted({name for name in files if name and not name.startswith((
                     '.github/',
+                    'node_modules/',
                     'docs/marketplace/',
                     'lang/da/',
                 )) and name not in {
                     '.gitattributes',
+                    '.gitignore',
+                    'package.json',
+                    'package-lock.json',
                     'docs/MARKETPLACE-LISTING.md',
                 }})
 required = {'version.php', 'LICENSE', 'lang/en/spatialforum.php', 'db/install.xml',

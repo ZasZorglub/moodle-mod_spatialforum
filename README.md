@@ -74,7 +74,7 @@ Compact view is a presentation-only choice stored for the current browser tab. I
 
 The activity uses Moodle's introduction once and a compact toolbar. Reading-route emphasis preserves text contrast. New posts have their own heading and Create post action. Ordinary replies start with the message editor and an always-visible original-post control; whole-parent quoting is optional below the editor. The Marketplace package ships English labels. The Danish translation is retained in the source repository for later AMOS submission. See `tests/UX-050.md` for acceptance and verification boundaries.
 
-Build the dependency-free AMD wrappers with `node scripts/build-amd.mjs`. The group-support development build adds post audiences and a legacy-audience review gate. See [group verification](tests/GROUPS-070.md) before upgrading.
+For development, run `npm ci` followed by `npm run build` to transpile and minify the AMD modules and generate source maps. Run `npm run check` to detect stale build files. The release ZIP contains the built modules; Moodle administrators do not need Node.js. See [group verification](tests/GROUPS-070.md) before upgrading.
 
 ## 0.4.0 legacy selective-reply data
 

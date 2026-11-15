@@ -1,0 +1,13 @@
+{
+  "name": "moodle-mod-spatialforum-build",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-amd.mjs",
+    "check": "node scripts/build-amd.mjs --check"
+  },
+  "devDependencies": {
+    "@babel/core": "7.28.5",
+    "@babel/preset-env": "7.28.5",
+    "terser": "5.44.1"
+  }
+}
