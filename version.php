@@ -26,8 +26,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'mod_spatialforum';
-$plugin->version = 2026110101;
+$plugin->version = 2026111600;
 $plugin->requires = 2025041400;
 $plugin->supported = [500, 503];
 $plugin->maturity = MATURITY_RC;
-$plugin->release = '0.14.0-rc.1';
+$plugin->release = '0.14.0-rc.2';

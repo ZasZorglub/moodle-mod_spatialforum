@@ -17,4 +17,4 @@ Prepared files already exist in `docs/marketplace/screenshots/`. Upload at least
 
 Repository files do not populate the Marketplace listing automatically. This issue remains outstanding until the images have been uploaded and verified on the listing.
 
-These changes prepare the next release. They do not change the version of the already submitted release or publish a Marketplace update.
+Prepared release: **0.14.0-rc.2 (2026111600)**. Includes the AMD build and boilerplate corrections requested during Marketplace review. Marketplace publication must be verified separately.
