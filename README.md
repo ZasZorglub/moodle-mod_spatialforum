@@ -4,7 +4,7 @@ Spatial forum is a Moodle activity module that makes branching discussion easier
 
 ## Compatibility and release status
 
-- Stable release **1.0.0**. Existing forums keep their content and settings.
+- Stable release **1.0.1**. Existing forums keep their content and settings.
 - Declared installation minimum: Moodle LMS 5.0 (`requires = 2025041400`). This is a minimum-version gate, not proof that every later version has been tested.
 - The previous release was tested on Moodle LMS 5.2.2+, PHP 8.3 and MariaDB 11.4. Current release results and database coverage are recorded in [docs/RELEASE-CANDIDATE.md](docs/RELEASE-CANDIDATE.md).
 - Moodle Workplace compatibility has not been verified and is not claimed for this release.

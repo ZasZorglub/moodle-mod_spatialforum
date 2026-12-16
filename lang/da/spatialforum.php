@@ -22,7 +22,6 @@
  * @license    https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-
 $string['addexcerpt'] = 'Tilføj markeret tekst';
 $string['allowedmediatypes'] = 'Tilladte mediefiltyper';
 $string['allowedmediatypes_desc'] = 'Vælg understøttede billed-, lyd-, video- og undertekstformater. Et tomt valg bruger alle understøttede formater. Grænserne gælder uploadede filer; eksterne medielinks forbliver eksterne.';
